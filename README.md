@@ -126,3 +126,7 @@ On the free tier, each question uses one chat request, plus one more for a follo
 - Search compares the question with every chunk, which is fine for a few thousand chunks. A larger collection would need an approximate nearest-neighbour index or a vector database.
 - Scanned PDFs need OCR first.
 - Next steps: hybrid keyword and vector search, reranking, and an evaluation set that measures retrieval hit rate and answer quality.
+
+## About this project
+
+I built the core pipeline (chunking, cosine similarity, retrieval and grounded prompting) step by step while learning RAG. This extended version was developed with AI assistance.
