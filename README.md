@@ -62,7 +62,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Copy `.env.example` to `.env` and add your key:
+Create a file named `.env` in the project folder and add your key:
 
 ```
 GEMINI_API_KEY=your-key-here
