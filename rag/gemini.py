@@ -29,7 +29,7 @@ def make_client():
     if not (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")):
         raise MissingAPIKeyError(
             "No API key found. Create a key at https://aistudio.google.com/apikey, "
-            "then put GEMINI_API_KEY=your-key in a .env file (see .env.example)."
+            "then put GEMINI_API_KEY=your-key in a .env file in the project folder."
         )
 
     from google import genai
